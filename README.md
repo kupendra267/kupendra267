@@ -50,7 +50,7 @@
 ```yaml
 Name: J Kupendra Reddy
 Degree: B.Tech in CSE (AI & ML) @ SIETK, Puttur
-Academic Score: 8.96 / 10.0 CGPA
+Academic Score: 8.98 / 10.0 CGPA
 Location: Andhra Pradesh, India
 Focus: Artificial Intelligence, Generative AI, Full-Stack Web Engineering
 Open To: Junior Software Engineer, Full-Stack Developer & AI/ML Engineer Roles
