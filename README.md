@@ -9,7 +9,7 @@
 
   <!-- Tagline -->
   <p align="center">
-    <b>🎓 Computer Science & Engineering (AI & ML) Student @ SIETK (CGPA 8.96)</b><br/>
+    <b>🎓 Computer Science & Engineering (AI & ML) Student @ SIETK (CGPA 8.98)</b><br/>
     <i>Passionate about Artificial Intelligence, Full-Stack Development, and Building High-Impact Platforms 🚀</i>
   </p>
 
